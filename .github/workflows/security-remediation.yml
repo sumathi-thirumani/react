@@ -100,6 +100,6 @@ jobs:
       llm_grouping_enabled: ${{ inputs.llm_grouping_enabled }}
       llm_verification_suggestions_enabled: false
       # python_version: ${{ inputs.python_version }}
-      # node_version: ${{ inputs.node_version }}
+      node_version: '24.22.1'
       # dotnet_version: ${{ inputs.dotnet_version }}
       yarn_version: '1.22.22'
